@@ -1,0 +1,14 @@
+{
+  "updates": [
+    {"trip_id": "T101", "stop_id": "S1", "actual_arrival": "08:18"},
+    {"trip_id": "T101", "stop_id": "S2", "actual_arrival": "08:22"},
+    {"trip_id": "T102", "stop_id": "S1", "actual_arrival": "09:05"},
+    {"trip_id": "T102", "stop_id": "S2", "actual_arrival": "09:20"},
+    {"trip_id": "T201", "stop_id": "S3", "actual_arrival": "07:48"},
+    {"trip_id": "T201", "stop_id": "S4", "actual_arrival": "08:10"},
+    {"trip_id": "T202", "stop_id": "S3", "actual_arrival": "10:25"},
+    {"trip_id": "T202", "stop_id": "S4", "actual_arrival": "10:47"},
+    {"trip_id": "T301", "stop_id": "S5", "actual_arrival": "12:00"},
+    {"trip_id": "T302", "stop_id": "S5", "actual_arrival": "00:01"}
+  ]
+}
